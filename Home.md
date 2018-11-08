@@ -1,10 +1,22 @@
 ![Pokémon](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/pokemon.png)
 
-En esta Wiki voy a hablar de dos Pokémon tipo ![Dragón](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/Tipo_drag%C3%B3n.gif) ![Volador](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/Tipo_volador.gif) que aparecieron por primera vez en la 6ª generación de Pokémon, concretamente en las ediciones ![Pokemon XY](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/pokemonxysmall.png).
+En esta [Wiki](https://github.com/Koocachookies/Markdown/wiki/Home) voy a hablar de dos _Pokémon_ tipo ![Dragón](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/Tipo_drag%C3%B3n.gif) ![Volador](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/Tipo_volador.gif) que aparecieron por primera vez en la 6ª generación de _Pokémon_, concretamente en las ediciones ![Pokemon XY](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/pokemonxysmall.png).
 
-Los Pokémon en cuestión son:
+Los _Pokémon_ en cuestión son:
 
-Noibat #714 | Noivern #715
+**Noibat _#714_** | **Noivern _#715_**
 ------------ | -------------
-![Noibat](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/714.png) | ![Noivern](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/715.png)
-Contenido celda 1 | Contenido celda 2
+[![Noibat](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/714.png)](Noibat) | [![Noivern](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/715.png)](Noivern)
+
+
+> Why do Pokémon compete and battle so hard for you?  
+They do so because they can see the love and trust you have towards Pokémon.  
+Never forget that.  
+>  
+>Prof. Oak
+
+![Prof. Oak](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/prof_oak.png)
+
+***
+
+
