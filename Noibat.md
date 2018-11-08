@@ -14,5 +14,5 @@
 * Ni el más recio de los luchadores profesionales seria capaz de aguantar sus ondas ultrasónicas de 200 000 Hz sin marearse e hincar la rodilla.
 * Le encanta la fruta, pero es tan selecto que emite ondas ultrasónicas para detectar cuáles están maduras y el resto lo descarta
 
-[x] Normal
-[ ] Shiny
+* [x] Normal
+* [ ] Shiny
