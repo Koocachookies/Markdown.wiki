@@ -7,4 +7,5 @@
 **Peso** | 8,0 kg
 **Altura** | 0,5 m
 **Grupo huevo** | Volador
+**Grito** | [Descargar](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/Grito_de_Noibat.ogx)
 **Evolución** | [![Noibat](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/714_small.png)](Noibat) ![Nivel48](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/arrowlvl2.png) [![Noivern](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/715_small.png)](Noivern)
