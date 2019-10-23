@@ -2,6 +2,6 @@
 
 Ficha |Personal
 --- | ---
-**Foto** | [![Señor](https://markdown.es/wp-content/uploads/2017/04/Javier-Cristobal.jpg)](https://markdown.es/sintaxis-markdown/)
+**Foto** | [![Señor](https://github.com/Koocachookies/Markdown/blob/master/Wiki%20Resources/715.png)](Noivern)
 **Nombre** | Crjstobal
 **Edad** | *Unknown*
