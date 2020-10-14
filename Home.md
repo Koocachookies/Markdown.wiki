@@ -19,4 +19,4 @@ Never forget that.
 
 ***
 
-[Link a la página](La pagina)
+[Link a la página](La%20pagina)
